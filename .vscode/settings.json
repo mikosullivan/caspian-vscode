@@ -1,0 +1,30 @@
+{
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": "keyword.control.casp",
+                "settings": {
+                    "foreground": "#82AAFF"
+                }
+            },
+            {
+                "scope": "keyword.declaration.casp",
+                "settings": {
+                    "foreground": "#82AAFF"
+                }
+            },
+            {
+                "scope": "keyword.other.casp",
+                "settings": {
+                    "foreground": "#82AAFF"
+                }
+            },
+            {
+                "scope": "keyword.operator.logical.casp",
+                "settings": {
+                    "foreground": "#82AAFF"
+                }
+            }
+        ]
+    }
+}
